@@ -4,6 +4,10 @@ A realtime multiplayer hand-cricket game built with React, Firebase, and a conte
 
 The application models a complete match rather than a single number-guessing screen: players join rooms, form teams, handle the toss and draft, play timed innings, resolve ties through super overs, and review match and series results.
 
+[Play Hand Cricket on Firebase Hosting](https://hand-cricket-f9e44.web.app/)
+
+![Hand Cricket Pro Arena home screen](docs/images/readme-preview.jpg)
+
 ## Highlights
 
 - Realtime multiplayer rooms backed by Firebase Realtime Database
