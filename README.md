@@ -8,6 +8,13 @@ The application models a complete match rather than a single number-guessing scr
 
 ![Hand Cricket Pro Arena home screen](docs/images/readme-preview.jpg)
 
+## Play modes
+
+- **Solo**: play against the adaptive bot; it considers recent move patterns and stored game context.
+- **Multiplayer**: create or join a room, assign teams, complete the toss and draft, then play a full series. Match state includes team chat and player statistics.
+
+This is a Firebase-based game prototype. The move-locking UI is not a server-enforced anti-cheat guarantee.
+
 ## Highlights
 
 - Realtime multiplayer rooms backed by Firebase Realtime Database
@@ -75,7 +82,7 @@ src/
 ```bash
 git clone https://github.com/Sandeshkumar0/Hand_Cricket.git
 cd Hand_Cricket
-npm install
+npm ci
 npm run dev
 ```
 
